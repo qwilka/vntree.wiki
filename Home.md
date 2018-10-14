@@ -10,3 +10,4 @@ https://github.com/akesterson/dpath-python  accessing and searching dictionaries
 ### YAML
 https://github.com/yaml/pyyaml  
 https://stackoverflow.com/questions/19439765/is-there-a-way-to-construct-an-object-using-pyyaml-construct-mapping-after-all-n  
+https://stackoverflow.com/questions/7224033/default-constructor-parameters-in-pyyaml  
