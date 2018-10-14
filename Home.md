@@ -8,7 +8,8 @@ https://github.com/inveniosoftware/dictdiffer  module that helps you to diff and
 https://github.com/akesterson/dpath-python  accessing and searching dictionaries via /slashed/paths  
 
 
-### YAML
+### PyYAML
 https://github.com/yaml/pyyaml  
+https://pyyaml.org/wiki/PyYAMLDocumentation  
 https://stackoverflow.com/questions/19439765/is-there-a-way-to-construct-an-object-using-pyyaml-construct-mapping-after-all-n  
 https://stackoverflow.com/questions/7224033/default-constructor-parameters-in-pyyaml  
