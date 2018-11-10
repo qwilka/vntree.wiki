@@ -7,6 +7,9 @@ https://github.com/c0fec0de/anytree  Python tree data library
 https://github.com/inveniosoftware/dictdiffer  module that helps you to diff and patch dictionaries
 https://github.com/akesterson/dpath-python  accessing and searching dictionaries via /slashed/paths  
 
+### Python 
+https://stackoverflow.com/questions/17959996/get-python-class-object-from-class-name-string-in-the-same-module  
+
 
 ### PyYAML
 https://github.com/yaml/pyyaml  
