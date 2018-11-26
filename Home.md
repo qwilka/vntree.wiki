@@ -9,6 +9,7 @@ https://github.com/akesterson/dpath-python  accessing and searching dictionaries
 
 ### Python 
 https://stackoverflow.com/questions/17959996/get-python-class-object-from-class-name-string-in-the-same-module  
+https://stackoverflow.com/a/19189366  tree = lambda: defaultdict(tree)   
 
 
 ### PyYAML
