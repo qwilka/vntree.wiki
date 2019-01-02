@@ -14,6 +14,12 @@ https://www.python.org/dev/peps/pep-0257/  PEP 257 -- Docstring Conventions
 https://stackoverflow.com/questions/1523427/what-is-the-common-header-format-of-python-files    
 https://www.python.org/dev/peps/pep-0287/  PEP 287 -- reStructuredText Docstring Format  
 
+### Sphinx
+https://www.sphinx-doc.org/en/1.8/contents.html  
+https://pythonhosted.org/an_example_pypi_project/sphinx.html  
+http://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html  
+https://nbsphinx.readthedocs.io/en/0.4.1/usage.html  
+
 
 ### PyYAML
 https://github.com/yaml/pyyaml  
