@@ -15,7 +15,7 @@ https://stackoverflow.com/questions/1523427/what-is-the-common-header-format-of-
 https://www.python.org/dev/peps/pep-0287/  PEP 287 -- reStructuredText Docstring Format  
 
 ### Sphinx
-https://www.sphinx-doc.org/en/1.8/contents.html  
+http://www.sphinx-doc.org/en/stable/index.html  
 https://pythonhosted.org/an_example_pypi_project/sphinx.html  
 http://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html  
 https://nbsphinx.readthedocs.io/en/0.4.1/usage.html  
