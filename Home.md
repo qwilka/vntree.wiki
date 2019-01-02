@@ -12,6 +12,7 @@ https://stackoverflow.com/questions/17959996/get-python-class-object-from-class-
 https://stackoverflow.com/a/19189366  tree = lambda: defaultdict(tree)   
 https://www.python.org/dev/peps/pep-0257/  PEP 257 -- Docstring Conventions  
 https://stackoverflow.com/questions/1523427/what-is-the-common-header-format-of-python-files    
+https://www.python.org/dev/peps/pep-0287/  PEP 287 -- reStructuredText Docstring Format  
 
 
 ### PyYAML
