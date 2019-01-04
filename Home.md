@@ -27,7 +27,7 @@ https://github.com/sphinx-doc/sphinx/issues/3382#issuecomment-409068915
 
 1. Create an empty .nojekyll file in the root folder to turn off Jekyll.
 1. Create an index.html file in the root folder with contents:
-1. "<meta http-equiv="refresh" content="0; url=./_build/html/index.html" />"
+1. \<meta http-equiv="refresh" content="0; url=./_build/html/index.html" />
 1. Run make html then add, commit and push the repo.
 1. In the GitHub Pages box in the project Settings page, choose to use master branch.
 1. Visit https://<username>.github.io/<repo>
