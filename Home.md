@@ -23,15 +23,14 @@ https://nbsphinx.readthedocs.io/en/0.4.1/usage.html
 https://stackoverflow.com/questions/47356997/pushed-nojekyll-file-to-github-pages-no-effect  
 https://blog.github.com/2016-08-22-publish-your-project-documentation-with-github-pages/  
 **https://github.com/sphinx-doc/sphinx/issues/3382**  
-https://github.com/sphinx-doc/sphinx/issues/3382#issuecomment-409068915
+https://github.com/sphinx-doc/sphinx/issues/3382#issuecomment-409068915  
 
-
-    Create an empty .nojekyll file in the root folder to turn off Jekyll.
-    Create an index.html file in the root folder with contents:
-    <meta http-equiv="refresh" content="0; url=./_build/html/index.html" />
-    Run make html then add, commit and push the repo.
-    In the GitHub Pages box in the project Settings page, choose to use master branch.
-    Visit https://<username>.github.io/<repo>
+1. Create an empty .nojekyll file in the root folder to turn off Jekyll.
+1. Create an index.html file in the root folder with contents:
+1. <meta http-equiv="refresh" content="0; url=./_build/html/index.html" />
+1. Run make html then add, commit and push the repo.
+1. In the GitHub Pages box in the project Settings page, choose to use master branch.
+1. Visit https://<username>.github.io/<repo>
 
 
 
