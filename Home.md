@@ -22,6 +22,7 @@ http://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html
 https://nbsphinx.readthedocs.io/en/0.4.1/usage.html  
 https://stackoverflow.com/questions/47356997/pushed-nojekyll-file-to-github-pages-no-effect  
 https://blog.github.com/2016-08-22-publish-your-project-documentation-with-github-pages/  
+**https://github.com/sphinx-doc/sphinx/issues/3382**  
 
 
 ### PyYAML
