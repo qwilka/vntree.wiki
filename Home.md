@@ -1,4 +1,9 @@
 
+tree data structures
+====================
+https://medium.com/the-renaissance-developer/learning-tree-data-structure-27c6bb363051  
+https://en.wikipedia.org/wiki/Tree_traversal  
+
 ### other trees
 https://github.com/c0fec0de/anytree  Python tree data library  
 
